@@ -1,0 +1,15 @@
+[package]
+name = "cargo-asan"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "A cargo subcommand that runs any cargo command with AddressSanitizer enabled"
+readme = "README.md"
+keywords = ["cargo", "subcommand", "sanitizer", "asan", "address-sanitizer"]
+categories = ["development-tools", "development-tools::cargo-plugins"]
+exclude = ["tests"]
+
+[dependencies]
+
+[profile.release]
+lto = true
